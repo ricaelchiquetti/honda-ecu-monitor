@@ -1,0 +1,15 @@
+# gerados pelo build
+bin/
+painel/dist/
+painel/node_modules/
+# binário do `go build` na raiz
+/ecu-monitor
+/ecu-monitor.exe
+
+# dados desta máquina
+logs/
+config.json
+
+# ferramentas do editor
+.github/modernize/
+.vscode/
